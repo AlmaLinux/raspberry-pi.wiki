@@ -7,14 +7,14 @@ Modify `user-data` file FAT boot volume named `CIDATA` to make your additional i
 
 The default user is `almalinux`. Add your SSH public key to enable to login to your Raspberry Pi.
 
-```yaml
-users:
-  - name: almalinux
-    groups: [ adm, systemd-journal ]
-    sudo: [ "ALL=(ALL) NOPASSWD:ALL" ]
-    ssh_authorized_keys:
-      # Put here your ssh public keys
-      #- ssh-ed25519 AAAAC3Nz...
-      - ssh-rsa 
+```diff
+--- user-data.orig      2023-05-08 06:09:42.000000000 +0000
++++ user-data   2023-05-08 06:09:34.000000000 +0000
+@@ -18,4 +18,5 @@
+     ssh_authorized_keys:
+       # Put here your ssh public keys
+       #- ssh-ed25519 AAAAC3Nz...
++      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQ
 ```
 
+## 
