@@ -58,15 +58,3 @@ If you installed a GUI, and your screen has a black border around it, apply this
 **Step 4**: Type Ctrl+x on your keyboard to exit nano, and a little message at the bottom or the terminal will say, “save modified buffer?’. Type y for ‘yes’.
 
 **Step 5**: `reboot`
-
-## Changelog
-2021-11-12
-- Updated to AlmaLinux 8.5
-- Updated Kernel to version 5.10.78
-
-2021-10-05
-- Relocated images, added kernels and release packages to RPi-specific repository
-- Updated Kernel to version 5.10.60
-- Fixed Wi-Fi via an updated `linux-firmware` package to include Matthias Brugger's <mbrugger@suse.com> fix for Raspberry Pi
-- Include Fabian Arrotin's <arrfab@centos.org> `rootfs-expand`
-- Reduced swap size to 100MB to match Raspberry Pi OS
