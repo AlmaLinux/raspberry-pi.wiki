@@ -16,4 +16,3 @@ The default user is `almalinux`. Add your SSH public key to enable to login to y
 +      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQ...
 ```
 
-## Set default user password & enab
