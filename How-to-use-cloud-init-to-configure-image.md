@@ -13,7 +13,7 @@ The default user is `almalinux`. Add your SSH public key to enable to login to y
 +      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQ...
 ```
 
-## Set default user's password & enable SSH password authentication
+## Change default user's password
 
 Specify hashed password like this. Use `mkpasswd -m sha-512` command to generate hashed password.
 
@@ -22,12 +22,12 @@ Specify hashed password like this. Use `mkpasswd -m sha-512` command to generate
      groups: [ adm, systemd-journal ]
      sudo: [ "ALL=(ALL) NOPASSWD:ALL" ]
 +    lock_passwd: false
-+    passwd: $6$hjdBm161zuYLfb9.$jkJkq5pQDkFvWPeJhnon9xHIX93SgLTNLsyQcddWJLcQGcM8qHkxDztbwt1DzTP6dmlQ3J.AA6h4JeGaVg.pS1
-+    expire: false
++    passwd: "$6$hjdBm161zuYLfb9.$jkJkq5pQDkFvWPeJhnon9xHIX93SgLTNLsyQcddWJLcQGcM8qHkxDztbwt1DzTP6dmlQ3J.AA6h4JeGaVg.pS1"
      ssh_authorized_keys:
        # Put here your ssh public keys
        #- ssh-ed25519 AAAAC3Nz...
 ```
+##  Enable SSH password authentication
 
 Change `ssh_pwauth` to `true` to allow SSH password authentication.
 
