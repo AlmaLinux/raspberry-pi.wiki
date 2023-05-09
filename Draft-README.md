@@ -13,7 +13,7 @@ This has been tested on Raspberry Pi 3 and 4.
 
 Please file any bugs on https://bugs.almalinux.org and feel free to discuss on our [Community Chat](https://chat.almalinux.org), the [Forums](https://almalinux.discourse.group/t/about-the-raspberry-pi-category/333) or [Reddit](https://www.reddit.com/r/AlmaLinux/).
 
-**Step 1**: [Grab the image](https://repo.almalinux.org/rpi/images/AlmaLinux-8-RaspberryPi-latest.aarch64.raw.xz), verify the [CHECKSUM](https://repo.almalinux.org/rpi/images/CHECKSUM) and burn it to an SD card using [Fedora Media Writer](https://github.com/FedoraQt/MediaWriter/releases/) , [Balena Etcher](https://www.balena.io/etcher/), RPi Image, dd or whatever tool you choose.
+**Step 1**: Grab the image for [AlmaLinux 8](https://repo.almalinux.org/almalinux/8/raspberrypi/images/) or [AlmaLinux 9](https://repo.almalinux.org/almalinux/9/raspberrypi/images/), verify the CHECKSUM and burn it to an SD card using [Fedora Media Writer](https://github.com/FedoraQt/MediaWriter/releases/) , [Balena Etcher](https://www.balena.io/etcher/), RPi Imager, dd or whatever tool you choose.
 
 **Step 2**: Insert your SD Card into your Raspberry Pi and boot!
 
