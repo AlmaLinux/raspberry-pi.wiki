@@ -15,10 +15,11 @@ Please file any bugs on https://bugs.almalinux.org and feel free to discuss on o
 
 **Step 1**: Grab the image for [AlmaLinux 8](https://repo.almalinux.org/almalinux/8/raspberrypi/images/) or [AlmaLinux 9](https://repo.almalinux.org/almalinux/9/raspberrypi/images/), verify the CHECKSUM and burn it to an SD card using [Fedora Media Writer](https://github.com/FedoraQt/MediaWriter/releases/) , [Balena Etcher](https://www.balena.io/etcher/), RPi Imager, dd or whatever tool you choose.
 
-**Step 2**: Insert your SD Card into your Raspberry Pi and boot!
+**Step 2**: Modify `user-data` file in `CIDATA` volume if you would like to make additional customization to the image. See the wiki page [How to use cloud init to configure image](https://github.com/AlmaLinux/raspberry-pi/wiki/How-to-use-cloud-init-to-configure-image) for further information.
 
-**Step 3**: Login. The user is `almalinux` password is `almalinux`. Use `sudo` to become `root`.
+**Step 3**: Insert your SD Card into your Raspberry Pi and boot!
 
+**Step 4**: Login. The default user is `almalinux` password is `almalinux`. Use `sudo` to become `root`.
 
 ## **Bonus Round #1:** Connecting to Wi-Fi.
 **WI-FI NOW WORKS OUT OF THE BOX!**
