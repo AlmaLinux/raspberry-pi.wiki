@@ -15,11 +15,10 @@ Please file any bugs on https://bugs.almalinux.org and feel free to discuss on o
 
 **Step 1**: [Grab the image](https://repo.almalinux.org/rpi/images/AlmaLinux-8-RaspberryPi-latest.aarch64.raw.xz), verify the [CHECKSUM](https://repo.almalinux.org/rpi/images/CHECKSUM) and burn it to an SD card using [Fedora Media Writer](https://github.com/FedoraQt/MediaWriter/releases/) , [Balena Etcher](https://www.balena.io/etcher/), RPi Image, dd or whatever tool you choose.
 
-**Step 2**: Insert your SD Card into your Raspberry PI and boot!
+**Step 2**: Insert your SD Card into your Raspberry Pi and boot!
 
-**Step 3**: Login. The user is `root` password is `almalinux`.
+**Step 3**: Login. The user is `almalinux` password is `almalinux`. Use `sudo` to become `root`.
 
-**Step 4**: Resize your root filesystem by running `rootfs-expand`. (Thanks Fabian!)
 
 ## **Bonus Round #1:** Connecting to Wi-Fi.
 **WI-FI NOW WORKS OUT OF THE BOX!**
