@@ -1,9 +1,5 @@
 # AlmaLinux Official Raspberry Pi Image
 
-[![asciicast](https://asciinema.org/a/423618.svg)](https://asciinema.org/a/423618)
-
-Last Update 2021-11-12: [Changelog](#changelog) below.
-
 This repository is the home of the Official AlmaLinux Raspberry Pi Image.
 
 Images made possible by the incredible work contributed by the immortal [Pablo Greco](https://github.com/psgreco), [Mark Verlinde](https://github.com/markVnl) and [Fabian Arrotin](https://github.com/arrfab).
