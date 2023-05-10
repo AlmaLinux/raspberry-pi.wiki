@@ -55,3 +55,20 @@ ethernets:
         - 8.8.8.8
         - 8.8.4.4
 ```
+
+## Network configuration: 
+
+Generally, the following `network-config` configuration enables to connect to Wi-Fi however this is not supported in AlmaLinux.
+
+
+```
+version: 2
+
+wifis:
+  wlan0:
+    dhcp4: true
+    optional: true
+    access-points:
+      "Wi-Fi_SSID":
+        password: "Wi-Fi_PreSharedKey"
+```
