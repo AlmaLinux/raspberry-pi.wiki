@@ -61,7 +61,7 @@ ethernets:
 Generally, the following `network-config` configuration enables to connect to Wi-Fi however this is not supported in AlmaLinux.
 
 
-```
+```yaml
 version: 2
 
 wifis:
