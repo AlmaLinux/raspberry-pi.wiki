@@ -1,6 +1,6 @@
 AlmaLinux Raspberry Pi image supports [cloud-init](https://cloudinit.readthedocs.io/en/latest/) to perform automated initialization & customization. This page describes some typical examples to setup AlmaLinux Raspberry Pi image. See [the cloud-init official documentation](https://cloudinit.readthedocs.io/en/latest/index.html) for further information.
 
-Modify `user-data` file in FAT boot volume named `CIDATA` (the same location where config.txt exists) to make your additional initialization. Please note that cloud-init usually only works at very first boot so Modification to `user-data` file must be done before inserting SD card and power on your Raspberry Pi.
+Modify `user-data` file in FAT boot volume named `CIDATA` (the same location where config.txt exists) to make your additional initialization. Please note that cloud-init usually only works at very first boot so modification to `user-data` file must be done before inserting SD card and power on your Raspberry Pi. 
 
 ## Add SSH public key to default user
 
@@ -21,7 +21,7 @@ Specify hashed password like this. Use `mkpasswd -m sha-512` command to generate
    - name: almalinux
      groups: [ adm, systemd-journal ]
      sudo: [ "ALL=(ALL) NOPASSWD:ALL" ]
-+    lock_passwd: false
+     lock_passwd: false
 +    passwd: "$6$hjdBm161zuYLfb9.$jkJkq5pQDkFvWPeJhnon9xHIX93SgLTNLsyQcddWJLcQGcM8qHkxDztbwt1DzTP6dmlQ3J.AA6h4JeGaVg.pS1"
      ssh_authorized_keys:
        # Put here your ssh public keys
@@ -34,4 +34,24 @@ Change `ssh_pwauth` to `true` to allow SSH password authentication.
 ```diff
 -ssh_pwauth: false
 +ssh_pwauth: true
+```
+
+## Network configuration
+
+Put `network-config` file in the same location as `user-data`. The following example assigns a static IPv4 address to `eth0` interface.
+
+```yaml
+version: 2
+
+ethernets:
+  eth0:
+    dhcp4: false
+    optional: true
+    addresses:
+      - 192.168.1.99/24
+    gateway4: 192.168.1.1
+    nameservers:
+      addresses:
+        - 8.8.8.8
+        - 8.8.4.4
 ```
