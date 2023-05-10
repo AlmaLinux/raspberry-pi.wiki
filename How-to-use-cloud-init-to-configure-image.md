@@ -36,7 +36,7 @@ Change `ssh_pwauth` to `true` to allow SSH password authentication.
 +ssh_pwauth: true
 ```
 
-## Network configuration
+## Network configuration: wired network with a static IPv4 address
 
 Put `network-config` file in the same location as `user-data`. The following example assigns a static IPv4 address to `eth0` interface.
 
