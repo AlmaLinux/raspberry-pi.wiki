@@ -25,6 +25,8 @@ The default user is `almalinux`, password is `almalinux`. Use `sudo` to become `
 
 ## **Bonus Round #1:** Connecting to Wi-Fi
 
+You can configure to connect to Wi-Fi pre-boot. See the wiki page [How to use cloud-init to configure image](https://github.com/AlmaLinux/raspberry-pi/wiki/How-to-use-cloud-init-to-configure-image).
+
 **Step 1**: First, let's make sure Wi-Fi is enabled. `nmcli radio wifi` it should respond with `enabled`. Great.
 
 **Step 2**: Check out the list of local Wi-Fi networks next to you `nmcli dev wifi list`. You should see the one you want to connect to here.
