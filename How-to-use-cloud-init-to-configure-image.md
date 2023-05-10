@@ -56,10 +56,9 @@ ethernets:
         - 8.8.4.4
 ```
 
-## Network configuration: 
+## Network configuration: Wi-Fi with a dynamic IP address
 
 Generally, the following `network-config` configuration enables to connect to Wi-Fi however this is not supported in AlmaLinux.
-
 
 ```yaml
 version: 2
@@ -71,4 +70,11 @@ wifis:
     access-points:
       "Wi-Fi_SSID":
         password: "Wi-Fi_PreSharedKey"
+```
+
+Add the following two lines to `user-data` instead.
+
+```diff
++runcmd:
++  - nmcli dev connect wifi "Wi-Fi_SSID" password "Wi-Fi_PreSharedKey"
 ```
