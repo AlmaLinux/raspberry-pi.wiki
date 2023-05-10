@@ -72,7 +72,7 @@ wifis:
         password: "Wi-Fi_PreSharedKey"
 ```
 
-Add the following two lines to `user-data` instead.
+Add the following two lines at the bottom of `user-data` instead (example is diff style).
 
 ```diff
 +runcmd:
