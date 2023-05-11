@@ -2,8 +2,9 @@
 
 ## 2023-05-??
 - Updated to AlmaLinux 9.2 and 8.8
-- Wi-Fi now works with out of box with Raspberry Pi 400
-- Reworked image with cloud-init
+- Wi-Fi now works with out of box with Raspberry Pi 400 (#23)
+- Reworked image with cloud-init (#13)
+- Fixed missing GPG key issue (#19)
 
 ## 2021-11-12
 - Updated to AlmaLinux 8.5
