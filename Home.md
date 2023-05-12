@@ -1,1 +1,1 @@
-Welcome to the raspberry-pi wiki!
+See: https://wiki.almalinux.org/documentation/raspberry-pi.html
